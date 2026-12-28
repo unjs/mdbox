@@ -20,9 +20,8 @@ import { mergeStrings } from "../_utils";
  * @group parsing_utils
  */
 export async function initMdAstParser(opts: Options = {}): Promise<Parser> {
-  const { fromMarkdown, gfm, gfmFromMarkdown } = await import(
-    "mdbox/lib/mdast"
-  );
+  const { fromMarkdown, gfm, gfmFromMarkdown } =
+    await import("mdbox/lib/mdast");
 
   return {
     parse: (md: string) => {
